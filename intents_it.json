@@ -1,0 +1,155 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning"],
+      "responses": ["Hello! How can I assist you with IT issues?", "Hi! What problem are you facing?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Exit", "See you"],
+      "responses": ["Goodbye! Feel free to reach out again.", "Have a great day!"]
+    },
+    {
+      "tag": "wifi_issue",
+      "patterns": [
+        "WiFi not working",
+        "No internet connection",
+        "Internet problem",
+        "Can't connect to WiFi"
+      ],
+      "responses": [
+        "Try restarting your router.",
+        "Check if WiFi is turned on and reconnect.",
+        "Restart your device and router."
+      ]
+    },
+    {
+      "tag": "password_reset",
+      "patterns": [
+        "Forgot password",
+        "Reset my password",
+        "Can't login",
+        "Login issue"
+      ],
+      "responses": [
+        "Click on 'Forgot Password' and follow the steps.",
+        "Use the password reset option on the login page."
+      ]
+    },
+    {
+      "tag": "slow_computer",
+      "patterns": [
+        "Computer is slow",
+        "System lagging",
+        "PC running slow",
+        "Laptop very slow"
+      ],
+      "responses": [
+        "Try restarting your system.",
+        "Close unnecessary programs.",
+        "Check for malware or viruses."
+      ]
+    },
+    {
+      "tag": "software_install",
+      "patterns": [
+        "Install software",
+        "How to install application",
+        "Download app",
+        "Install program"
+      ],
+      "responses": [
+        "Download from official website and run the installer.",
+        "Follow installation instructions after downloading."
+      ]
+    },
+    {
+      "tag": "printer_issue",
+      "patterns": [
+        "Printer not working",
+        "Cannot print",
+        "Printer offline",
+        "Print issue"
+      ],
+      "responses": [
+        "Check printer connection and restart it.",
+        "Ensure printer is set as default device."
+      ]
+    },
+    {
+      "tag": "email_issue",
+      "patterns": [
+        "Email not working",
+        "Can't send email",
+        "Inbox not loading",
+        "Email problem"
+      ],
+      "responses": [
+        "Check your internet connection.",
+        "Verify email settings and try again."
+      ]
+    },
+    {
+      "tag": "update_system",
+      "patterns": [
+        "System update",
+        "Update software",
+        "Update OS",
+        "Install updates"
+      ],
+      "responses": [
+        "Go to settings and check for updates.",
+        "Install the latest updates from system settings."
+      ]
+    },
+    {
+      "tag": "virus_issue",
+      "patterns": [
+        "Virus in computer",
+        "Malware issue",
+        "System infected",
+        "Security problem"
+      ],
+      "responses": [
+        "Run a full antivirus scan.",
+        "Install a trusted antivirus software."
+      ]
+    },
+    {
+      "tag": "bluetooth_issue",
+      "patterns": [
+        "Bluetooth not working",
+        "Can't connect bluetooth",
+        "Bluetooth issue"
+      ],
+      "responses": [
+        "Turn Bluetooth off and on again.",
+        "Check if device is discoverable."
+      ]
+    },
+    {
+      "tag": "network_issue",
+      "patterns": [
+        "Network problem",
+        "LAN not working",
+        "Ethernet issue"
+      ],
+      "responses": [
+        "Check cable connection.",
+        "Restart router and system."
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [
+        "I don't understand",
+        "What?",
+        "Confused"
+      ],
+      "responses": [
+        "Sorry, I didn't understand. Can you explain your issue again?"
+      ]
+    }
+  ]
+}
